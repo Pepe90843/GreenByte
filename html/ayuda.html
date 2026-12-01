@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>CuidaMe — Tu apoyo, siempre contigo</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/onboarding.css">
+</head>
+<body class="onboarding-screen help-screen">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="onboarding-header help-header">
+    <a class="screen-back" href="mas-informacion.html" aria-label="Volver a la información"><span aria-hidden="true">‹</span></a>
+    <a class="cuida-logo" href="../index.html" aria-label="CuidaMe, inicio">
+      <svg class="logo-roof" viewBox="0 0 180 55" aria-hidden="true"><path d="M12 43 90 8l78 35"/></svg>
+      <span class="logo-heart logo-heart-top" aria-hidden="true">♥</span>
+      <span class="logo-word">Cuida<span>Me</span></span>
+      <span class="logo-heart logo-heart-bottom" aria-hidden="true">♥</span>
+      <span class="logo-tagline">Tu apoyo, siempre contigo ♡</span>
+    </a>
+  </header>
+
+  <main id="contenido" class="help-content">
+    <h1 class="sr-only">Tu apoyo, siempre contigo</h1>
+    <p class="help-intro">Una app pensada para personas con movilidad reducida, con recursos, ayuda y acompañamiento en tu día a día.</p>
+    <section class="help-features" aria-label="Funciones de CuidaMe">
+      <article>
+        <span class="help-feature-icon sage-icon">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="8" r="4"/><path d="M20 15h8l5 9h8m-20-9-3 12 11 2 5 8m-15-10H11l-4 7m7-7 2 10h10m-20-3a4 4 0 1 0 8 0m11 1a4 4 0 1 0 8 0"/></svg>
+        </span>
+        <span>Asistencia<br>personalizada</span>
+      </article>
+      <article>
+        <span class="help-feature-icon yellow-icon">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="32" rx="4"/><path d="M15 6v9m18-9v9M7 19h34m-25 7h3m8 0h3m-14 8h3m8 0h3"/></svg>
+        </span>
+        <span>Recordatorios<br>de citas y tareas</span>
+      </article>
+      <article>
+        <span class="help-feature-icon sage-icon">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M35 21a11 11 0 0 0-22 0c0 12-5 12-5 17h32c0-5-5-5-5-17Zm-15 22h8"/></svg>
+        </span>
+        <span>Avisos<br>importantes</span>
+      </article>
+      <article>
+        <span class="help-feature-icon yellow-icon">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="8"/><circle cx="9" cy="19" r="6"/><circle cx="39" cy="19" r="6"/><path d="M8 40a16 16 0 0 1 32 0Zm-7 0a9 9 0 0 1 13-8m33 8a9 9 0 0 0-13-8"/></svg>
+        </span>
+        <span>Contacto con<br>tu red de apoyo</span>
+      </article>
+    </section>
+
+    <div class="help-actions">
+      <button class="button button-primary help-login-button" type="button" data-demo-message="El inicio de sesión no está disponible en este prototipo.">Iniciar sesión</button>
+      <a class="button button-outline help-register-button" href="registro.html">Registrarse</a>
+    </div>
+
+    <div class="or-divider help-divider"><span></span><strong aria-hidden="true">♥</strong><span></span></div>
+    <button class="button google-button" type="button" disabled><span class="google-g" aria-hidden="true">G</span>Continuar con Google <small>No disponible en la demo</small></button>
+    <p class="prototype-note">Prototipo educativo · Sin cuentas, chat ni datos persistentes.</p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../js/script.js" defer></script>
+</body>
+</html>

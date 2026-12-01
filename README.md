@@ -1,6 +1,6 @@
 # CuidaMe
 
-CuidaMe es un prototipo web accesible para organizar apoyos cotidianos, recordatorios y recursos para personas con movilidad reducida y sus redes de apoyo. La interfaz se inspira en las imágenes de referencia incluidas en [`img/`](img/).
+CuidaMe es un prototipo web accesible para presentar el flujo inicial de una app de apoyo cotidiano para personas con movilidad reducida y sus redes de apoyo. La interfaz se inspira en las imágenes de referencia incluidas en [`img/`](img/).
 
 ## Empezar
 
@@ -8,15 +8,13 @@ Abre `index.html` en un navegador moderno. No hay paso de compilación ni depend
 
 ## Estructura
 
-- `index.html`: bienvenida y entrada principal.
-- `html/guia.html`: guía visual.
+- `index.html`: bienvenida.
+- `html/mas-informacion.html`: información sobre CuidaMe.
+- `html/ayuda.html`: acceso de muestra y entrada al registro.
 - `html/registro.html`: formulario de registro de muestra (no crea cuentas).
-- `html/perfil.html`, `html/necesidades.html`, `html/apoyos.html`: recorrido de selección de perfil y apoyos.
-- `html/inicio.html`, `html/historia.html`: pantallas principales de la app.
 - `css/style.css`: colores, tipografía, botones y estilos comunes.
 - `css/landing.css`: bienvenida.
-- `css/flow.css`: guía, registro y selección de apoyos.
-- `css/app.css`: inicio e historia.
+- `css/onboarding.css`: estilos de las pantallas de información, ayuda y registro.
 - `js/script.js`: interacciones del prototipo.
 - `docs/README.md`: guía del producto, diseño y límites de la demo.
 - `AGENTS.md`: contexto y pautas para colaborar en el repositorio.

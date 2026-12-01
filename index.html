@@ -4,48 +4,84 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f6ef">
-  <meta name="description" content="CuidaMe te ayuda a organizar los apoyos y cuidados de cada día.">
-  <title>CuidaMe — Tu apoyo, siempre contigo</title>
+  <meta name="description" content="CuidaMe te acompaña y te ayuda a organizar los apoyos y cuidados de cada día.">
+  <title>Bienvenido a CuidaMe</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/landing.css">
 </head>
-<body>
+<body class="welcome-screen">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="public-header">
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true">♡</span>
-      <span class="brand-name">Cuida<span>Me</span><small>Tu apoyo, siempre contigo</small></span>
+  <header class="welcome-header">
+    <a class="cuida-logo" href="index.html" aria-label="CuidaMe, inicio">
+      <svg class="logo-roof" viewBox="0 0 180 55" aria-hidden="true"><path d="M12 43 90 8l78 35"/></svg>
+      <span class="logo-heart logo-heart-top" aria-hidden="true">♥</span>
+      <span class="logo-word">Cuida<span>Me</span></span>
+      <span class="logo-heart logo-heart-bottom" aria-hidden="true">♥</span>
+      <span class="logo-tagline">Tu apoyo, siempre contigo ♡</span>
     </a>
-    <nav class="public-nav" aria-label="Navegación">
-      <a href="html/guia.html">Conoce CuidaMe</a>
-      <a class="button button-outline" href="html/registro.html">Crear cuenta</a>
-    </nav>
   </header>
 
-  <main id="contenido" class="landing-page">
-    <section class="landing-hero">
-      <div class="landing-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> UN ESPACIO HECHO PARA TI</p>
-        <h1>Tu apoyo,<br><span>siempre contigo.</span></h1>
-        <p>Una app pensada para personas con movilidad reducida, sus familias y profesionales. Organiza tu día y encuentra recursos para sentirte acompañado.</p>
-        <div class="welcome-actions">
-          <a class="button button-primary" href="html/inicio.html">Entrar como visitante <span aria-hidden="true">→</span></a>
-          <a class="button button-quiet" href="html/perfil.html">Descubrir mis apoyos</a>
-        </div>
-        <a class="landing-guide-link" href="html/guia.html"><span class="play-icon" aria-hidden="true">▶</span> ¿Primera vez por aquí? Mira la guía</a>
-      </div>
-      <div class="landing-image">
-        <img src="img/IMG_0583.png" alt="Ilustración de una familia acompañando a una persona con movilidad reducida">
-        <span class="landing-image-note">A tu ritmo, con respeto y cariño <span aria-hidden="true">♡</span></span>
-      </div>
+  <main id="contenido" class="welcome-layout">
+    <section class="welcome-copy">
+      <h1>¡Bienvenido<br>a CuidaMe! <span class="outline-heart" aria-hidden="true">♡</span></h1>
+      <p class="welcome-description">Una app pensada para personas con movilidad reducida, con el objetivo de facilitar tu día a día y ofrecerte apoyo cuando lo necesites.</p>
+
+      <section class="welcome-benefits" aria-labelledby="benefits-title">
+        <h2 id="benefits-title">¿Qué puedes hacer aquí?</h2>
+        <ul>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M10 3v6m12-6v6M4 13h24M10 18h3m6 0h3m-12 5h3m6 0h3"/></svg>
+            <span>Recibir recordatorios de citas y tareas importantes.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="10" r="5"/><circle cx="23" cy="11" r="4"/><path d="M2 28v-2a9 9 0 0 1 18 0v2Zm18 0v-2a7 7 0 0 1 11 0v2Z"/></svg>
+            <span>Contactar con tus familiares o cuidadores.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M24 13a8 8 0 0 0-16 0c0 9-4 9-4 12h24c0-3-4-3-4-12Zm-11 16h6"/></svg>
+            <span>Recibir avisos y notificaciones.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 5h22a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H16l-8 5v-5H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z"/><circle cx="10" cy="15" r="1"/><circle cx="16" cy="15" r="1"/><circle cx="22" cy="15" r="1"/></svg>
+            <span>Acceder a un chat de ayuda si necesitas asistencia.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 4.3 9 9.7 1.4-7 6.8 1.7 9.6-8.7-4.6-8.7 4.6 1.7-9.6-7-6.8 9.7-1.4Z"/></svg>
+            <span>Personalizar tu perfil y tus preferencias.</span>
+          </li>
+        </ul>
+      </section>
+
+      <p class="welcome-slogan">¡Todo en un solo lugar,<br>para que te sientas más seguro/a! <span aria-hidden="true">♡</span></p>
     </section>
 
-    <section class="landing-features" aria-label="Qué encontrarás en CuidaMe">
-      <article><span aria-hidden="true">♿</span><h2>Apoyos a tu medida</h2><p>Explora recursos para las tareas de cada día.</p></article>
-      <article><span aria-hidden="true">▦</span><h2>Recordatorios</h2><p>Ten presentes las citas y cosas importantes.</p></article>
-      <article><span aria-hidden="true">♡</span><h2>Tu historia</h2><p>Un espacio para lo que te hace ser tú.</p></article>
+    <section class="tutorial-card" aria-labelledby="tutorial-title">
+      <h2 id="tutorial-title"><span class="tutorial-play" aria-hidden="true">▶</span> Vídeo tutorial</h2>
+      <p>Descubre cómo usar la app paso a paso en este breve vídeo:</p>
+      <div class="tutorial-preview" role="img" aria-label="Vista previa decorativa; el vídeo todavía no está disponible">
+        <div class="tutorial-phone">
+          <span class="mini-logo">Cuida<span>Me</span></span>
+          <span class="mini-heart" aria-hidden="true">♥</span>
+        </div>
+        <span class="preview-play" aria-hidden="true">▶</span>
+        <span class="preview-caption">Vídeo próximamente</span>
+      </div>
+      <ol class="tutorial-steps">
+        <li><span>1</span>Inicia sesión o regístrate.</li>
+        <li><span>2</span>Explora las principales funciones.</li>
+        <li><span>3</span>Personaliza tu perfil y empieza a usarla.</li>
+      </ol>
+      <p class="tutorial-note">El vídeo no está disponible en este prototipo.</p>
     </section>
-    <p class="prototype-note">Prototipo educativo: algunas opciones son solo una demostración y no guardan datos.</p>
+
+    <div class="welcome-pagination" aria-label="Pantalla 1 de 3">
+      <span class="is-current"></span><span></span><span></span>
+    </div>
+
+    <nav class="welcome-actions" aria-label="Continuar">
+      <a class="button button-outline" href="html/ayuda.html">Saltar</a>
+      <a class="button button-primary" href="html/mas-informacion.html">Siguiente <span aria-hidden="true">→</span></a>
+    </nav>
   </main>
   <script src="js/script.js" defer></script>
 </body>

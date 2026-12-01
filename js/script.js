@@ -26,16 +26,52 @@ if (formularioRegistro) {
 
     const contrasena = document.querySelector('#contrasena').value;
     const confirmar = document.querySelector('#confirmar').value;
-    const mensaje = document.querySelector('#registro-mensaje');
 
     if (contrasena !== confirmar) {
-      mensaje.textContent = 'Las contraseñas no coinciden.';
+      mostrarMensaje('Las contraseñas no coinciden.');
     } else {
-      mensaje.textContent = 'Formulario de ejemplo correcto. No se ha creado ninguna cuenta.';
+      mostrarMensaje('Formulario de ejemplo correcto. No se ha creado ninguna cuenta.');
       formularioRegistro.reset();
+
+      botonesContrasena.forEach(function (boton) {
+        const campo = document.querySelector('#' + boton.dataset.passwordToggle);
+        const nombreCampo = boton.dataset.passwordToggle === 'confirmar'
+          ? 'confirmación de contraseña'
+          : 'contraseña';
+
+        campo.type = 'password';
+        boton.setAttribute('aria-pressed', 'false');
+        boton.setAttribute('aria-label', 'Mostrar ' + nombreCampo);
+      });
     }
   });
 }
+
+// Permite mostrar u ocultar las contraseñas del formulario de muestra.
+const botonesContrasena = document.querySelectorAll('[data-password-toggle]');
+
+botonesContrasena.forEach(function (boton) {
+  boton.addEventListener('click', function () {
+    const campo = document.querySelector('#' + boton.dataset.passwordToggle);
+    const mostrar = campo.type === 'password';
+    const nombreCampo = boton.dataset.passwordToggle === 'confirmar'
+      ? 'confirmación de contraseña'
+      : 'contraseña';
+
+    campo.type = mostrar ? 'text' : 'password';
+    boton.setAttribute('aria-pressed', String(mostrar));
+    boton.setAttribute('aria-label', (mostrar ? 'Ocultar ' : 'Mostrar ') + nombreCampo);
+  });
+});
+
+// Las opciones que requieren servicios externos solo explican el límite del prototipo.
+const accionesDeMuestra = document.querySelectorAll('[data-demo-message]');
+
+accionesDeMuestra.forEach(function (accion) {
+  accion.addEventListener('click', function () {
+    mostrarMensaje(accion.dataset.demoMessage);
+  });
+});
 
 // Marca la tarjeta de perfil que se ha elegido.
 const opcionesPerfil = document.querySelectorAll('.profile-option input');

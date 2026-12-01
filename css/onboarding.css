@@ -1,0 +1,995 @@
+.onboarding-screen {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: clip;
+  padding-bottom: 30px;
+  background:
+    radial-gradient(ellipse at -8% 18%, #dce8df 0 7%, transparent 7.3%),
+    radial-gradient(ellipse at 108% 8%, #fae7c7 0 9%, transparent 9.3%),
+    linear-gradient(180deg, #fffaf3, #fff8ee 72%, #f6e5d0);
+}
+
+.onboarding-header {
+  position: relative;
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.onboarding-header .cuida-logo {
+  width: min(100%, 350px);
+  padding-top: 2px;
+}
+
+.onboarding-header .logo-roof {
+  width: 180px;
+  height: 52px;
+}
+
+.onboarding-header .logo-word {
+  font-size: clamp(52px, 10vw, 75px);
+}
+
+.onboarding-header .logo-heart-top {
+  top: 24px;
+  font-size: 32px;
+}
+
+.onboarding-header .logo-heart-bottom {
+  font-size: 24px;
+}
+
+.onboarding-header .logo-tagline {
+  font-size: 15px;
+}
+
+.screen-back {
+  position: absolute;
+  z-index: 1;
+  top: 48px;
+  left: 28px;
+  display: none;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e2ece4;
+  color: var(--green);
+  font-size: 42px;
+  line-height: 1;
+}
+
+.screen-title {
+  margin: 11px auto 18px;
+  color: var(--green);
+  font-size: clamp(19px, 4vw, 27px);
+  font-weight: 600;
+  text-align: center;
+}
+
+.screen-title span {
+  color: var(--green);
+  font-size: 1.35em;
+}
+
+.information-content,
+.help-content,
+.signup-content {
+  width: min(100% - 32px, 720px);
+  margin: 0 auto;
+}
+
+.intro-cards {
+  padding: 17px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #fae0bd, #f8d8ae);
+  box-shadow: 0 8px 18px #503e2a24;
+}
+
+.intro-cards > h2 {
+  margin: 0 auto 15px;
+  color: #1d2724;
+  font-size: clamp(19px, 4vw, 27px);
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.intro-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.intro-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  padding: 13px 10px 12px;
+  border: 1px solid #e8cfad;
+  border-radius: 22px;
+  background: #fff0dc;
+  box-shadow: 0 5px 9px #433a3024;
+  text-align: center;
+}
+
+.intro-card-icon {
+  display: block;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 6px;
+}
+
+.intro-card-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--green);
+}
+
+.intro-card-icon .icon-cutout {
+  fill: #f8ead6;
+}
+
+.intro-card-icon .icon-heart {
+  fill: var(--coral);
+}
+
+.card-illustration {
+  width: 100%;
+  height: 112px;
+  margin: 2px 0 6px;
+}
+
+.scene-ground,
+.person-line,
+.chair-line {
+  fill: none;
+  stroke: #243d3c;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.person-skin {
+  fill: #efb78d;
+}
+
+.person-hair {
+  fill: #493a32;
+}
+
+.silver-hair {
+  fill: #c4c6b8;
+}
+
+.person-shirt {
+  fill: #65928c;
+}
+
+.coral-shirt {
+  fill: #dd887d;
+}
+
+.phone-body {
+  fill: #576b68;
+}
+
+.phone-screen {
+  fill: #fff8e9;
+}
+
+.phone-heart,
+.chat-heart {
+  fill: var(--coral);
+}
+
+.sparkle {
+  fill: var(--yellow);
+  stroke: #d7a24e;
+  stroke-width: 1;
+}
+
+.calendar {
+  fill: #fff8e9;
+  stroke: #65796f;
+  stroke-width: 2;
+}
+
+.calendar-lines {
+  fill: none;
+  stroke: var(--coral);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.chair-wheel {
+  fill: none;
+  stroke: #526b69;
+  stroke-width: 3;
+}
+
+.intro-card h3 {
+  margin: 4px 0 8px;
+  color: #172321;
+  font-size: clamp(14px, 2.2vw, 19px);
+  line-height: 1.18;
+}
+
+.intro-card p {
+  margin: 0;
+  color: #242d2b;
+  font-size: clamp(13px, 1.9vw, 17px);
+  line-height: 1.25;
+}
+
+.biometric-card {
+  margin-top: 18px;
+  padding: 12px 15px 15px;
+  border-radius: 23px;
+  background: #e2eee8;
+  box-shadow: 0 7px 14px #43524b20;
+}
+
+.biometric-card h2 {
+  margin: 0 0 10px;
+  color: #152421;
+  font-size: clamp(17px, 3.5vw, 24px);
+}
+
+.biometric-card h2 span {
+  font-size: .75em;
+  font-weight: 400;
+}
+
+.biometric-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.biometric-options button {
+  display: flex;
+  min-width: 0;
+  min-height: 69px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 7px;
+  border: 2px solid #56807e;
+  border-radius: 22px;
+  background: #f4f8ef;
+  color: var(--text);
+  opacity: .8;
+}
+
+.biometric-options button:disabled {
+  cursor: not-allowed;
+}
+
+.biometric-options svg {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  fill: none;
+  stroke: var(--green);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.biometric-options button > span {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+}
+
+.biometric-options strong {
+  font-size: 14px;
+}
+
+.biometric-options small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.discover-button {
+  display: flex;
+  width: 100%;
+  min-height: 57px;
+  margin-top: 16px;
+  border-radius: 999px;
+  font-size: clamp(17px, 3.5vw, 25px);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.discover-button {
+  background: #4a8d91;
+}
+
+.discover-button:hover {
+  background: var(--green-dark);
+}
+
+.or-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0;
+  color: #162421;
+  font-size: 19px;
+  text-align: center;
+}
+
+.or-divider > span {
+  height: 1px;
+  flex: 1;
+  background: #83948b;
+}
+
+.information-terms,
+.signup-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 13px auto 8px;
+  color: #32443f;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.information-terms input,
+.signup-terms input {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+.terms-reference {
+  color: var(--green-dark);
+  text-decoration: underline;
+}
+
+.information-login,
+.signup-existing {
+  margin: 9px 0;
+  color: #4a5350;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.information-login button,
+.signup-existing button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--green-dark);
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+}
+
+.prototype-note {
+  margin: 7px 0 0;
+  color: #69766e;
+  font-size: 10px;
+  text-align: center;
+}
+
+.help-header {
+  padding-bottom: 4px;
+}
+
+.help-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 24px;
+}
+
+.help-intro {
+  width: 100%;
+  margin: 7px 0 18px;
+  padding: 23px 26px;
+  border-radius: 32px;
+  background: #e1ebe2;
+  color: var(--green-dark);
+  font-size: clamp(18px, 3.5vw, 25px);
+  line-height: 1.35;
+  text-align: center;
+}
+
+.help-features {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.help-features article {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--green-dark);
+  font-size: clamp(12px, 2vw, 17px);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.help-feature-icon {
+  display: grid;
+  width: clamp(64px, 12vw, 96px);
+  height: clamp(64px, 12vw, 96px);
+  place-items: center;
+  border-radius: 50%;
+}
+
+.sage-icon {
+  background: #e1ebe2;
+}
+
+.yellow-icon {
+  background: #f8e4ba;
+}
+
+.help-feature-icon svg {
+  width: 53%;
+  height: 53%;
+  fill: none;
+  stroke: var(--green);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.8;
+}
+
+.help-actions {
+  display: grid;
+  width: 100%;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.help-actions .button {
+  min-height: 78px;
+  border-radius: 999px;
+  font-size: clamp(21px, 4vw, 31px);
+  font-weight: 500;
+}
+
+.help-register-button {
+  border: 2px solid var(--green);
+  background: transparent;
+  color: var(--green-dark);
+}
+
+.help-divider {
+  width: 100%;
+  margin: 17px 0;
+  color: var(--yellow);
+  font-size: 24px;
+}
+
+.google-button {
+  display: flex;
+  width: 100%;
+  min-height: 70px;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border-radius: 999px;
+  background: #f0efe5;
+  color: var(--green-dark);
+  font-size: clamp(18px, 3.5vw, 25px);
+  font-weight: 500;
+}
+
+.google-button small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.google-button:disabled {
+  cursor: not-allowed;
+}
+
+.google-g {
+  display: inline-block;
+  background: conic-gradient(from -45deg, #4285f4 0 25%, #34a853 25% 48%, #fbbc05 48% 70%, #ea4335 70% 86%, #4285f4 86%);
+  background-clip: text;
+  color: transparent;
+  font-size: 38px;
+  font-weight: 800;
+  -webkit-background-clip: text;
+}
+
+.help-content > .prototype-note {
+  margin-top: 16px;
+}
+
+.signup-content {
+  width: min(100% - 32px, 600px);
+  padding-bottom: 25px;
+}
+
+.native-signup-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.signup-field {
+  position: relative;
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  gap: 15px;
+  padding: 9px 18px;
+  border: 2px solid #719592;
+  border-radius: 999px;
+  background: #fffdf8;
+  color: var(--green);
+}
+
+.signup-field > svg {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.signup-field > input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: clamp(16px, 3.2vw, 22px);
+}
+
+.signup-field > input::placeholder {
+  color: #858986;
+  opacity: 1;
+}
+
+.signup-field:focus-within {
+  outline: 3px solid #d59b44;
+  outline-offset: 3px;
+}
+
+.password-toggle {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 4px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--green-dark);
+  cursor: pointer;
+}
+
+.password-toggle svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.password-toggle .eye-slash {
+  display: none;
+}
+
+.password-toggle[aria-pressed="false"] .eye-slash {
+  display: block;
+}
+
+.signup-submit {
+  width: 100%;
+  min-height: 76px;
+  margin-top: 7px;
+  border-radius: 999px;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.signup-divider {
+  margin: 13px 0;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.signup-providers {
+  display: grid;
+  gap: 10px;
+  padding: 0 12px;
+}
+
+.provider-button {
+  display: flex;
+  width: 100%;
+  min-height: 62px;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border: 2px solid #719592;
+  border-radius: 999px;
+  background: transparent;
+  color: #52615b;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.provider-button:disabled {
+  opacity: .62;
+  cursor: not-allowed;
+}
+
+.provider-button > svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: var(--green);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.apple-mark {
+  width: 30px;
+  height: 30px;
+  fill: #111;
+}
+
+.signup-terms {
+  margin: 18px auto 12px;
+  max-width: 490px;
+  color: var(--green-dark);
+  font-size: 14px;
+}
+
+.signup-existing {
+  font-size: 16px;
+}
+
+@media (min-width: 761px) {
+  .information-content {
+    width: min(100% - 48px, 900px);
+  }
+
+  .intro-cards {
+    padding: 22px;
+  }
+
+  .intro-card {
+    padding: 18px 15px;
+  }
+
+  .card-illustration {
+    height: 145px;
+  }
+
+  .biometric-card,
+  .discover-button,
+  .or-divider,
+  .information-terms,
+  .information-login,
+  .information-content > .prototype-note {
+    max-width: 760px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .discover-button {
+    width: min(100%, 760px);
+  }
+
+  .help-content {
+    width: min(100% - 48px, 900px);
+  }
+}
+
+@media (max-width: 760px) {
+  .screen-back {
+    display: grid;
+  }
+}
+
+@media (max-width: 600px) {
+  .screen-back {
+    top: 37px;
+    left: 15px;
+    width: 40px;
+    height: 40px;
+    font-size: 34px;
+  }
+
+  .onboarding-header {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .onboarding-header .cuida-logo {
+    width: min(100%, 300px);
+  }
+
+  .onboarding-header .logo-roof {
+    width: 145px;
+    height: 43px;
+  }
+
+  .onboarding-header .logo-word {
+    font-size: clamp(44px, 12vw, 62px);
+  }
+
+  .onboarding-header .logo-heart-top {
+    top: 20px;
+    font-size: 27px;
+  }
+
+  .onboarding-header .logo-tagline {
+    font-size: 13px;
+  }
+
+  .screen-title {
+    margin-top: 8px;
+    margin-bottom: 13px;
+    font-size: 18px;
+  }
+
+  .information-content,
+  .help-content,
+  .signup-content {
+    width: calc(100% - 24px);
+  }
+
+  .intro-cards {
+    padding: 11px;
+    border-radius: 22px;
+  }
+
+  .intro-cards > h2 {
+    margin-bottom: 9px;
+    font-size: clamp(14px, 4.2vw, 18px);
+  }
+
+  .intro-card-grid {
+    gap: 6px;
+  }
+
+  .intro-card {
+    padding: 8px 5px;
+    border-radius: 16px;
+  }
+
+  .intro-card-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .card-illustration {
+    height: 83px;
+    margin: 0 0 4px;
+  }
+
+  .intro-card h3 {
+    margin: 2px 0 5px;
+    font-size: clamp(11px, 3.15vw, 14px);
+  }
+
+  .intro-card p {
+    font-size: clamp(10px, 2.9vw, 13px);
+  }
+
+  .biometric-card {
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 19px;
+  }
+
+  .biometric-card h2 {
+    margin-bottom: 7px;
+    font-size: 16px;
+  }
+
+  .biometric-options {
+    gap: 6px;
+  }
+
+  .biometric-options button {
+    min-height: 58px;
+    gap: 5px;
+    padding: 4px;
+    border-radius: 16px;
+  }
+
+  .biometric-options svg {
+    width: 27px;
+    height: 27px;
+    flex-basis: 27px;
+  }
+
+  .biometric-options strong {
+    font-size: 11px;
+  }
+
+  .biometric-options small {
+    font-size: 8px;
+  }
+
+  .discover-button {
+    min-height: 49px;
+    margin-top: 11px;
+    font-size: 17px;
+  }
+
+  .information-terms {
+    font-size: 11px;
+  }
+
+  .information-login {
+    font-size: 14px;
+  }
+
+  .help-intro {
+    margin-top: 5px;
+    margin-bottom: 13px;
+    padding: 15px 17px;
+    border-radius: 26px;
+    font-size: 17px;
+  }
+
+  .help-features {
+    gap: 4px;
+  }
+
+  .help-features article {
+    gap: 5px;
+    font-size: 11px;
+  }
+
+  .help-feature-icon {
+    width: clamp(56px, 17vw, 72px);
+    height: clamp(56px, 17vw, 72px);
+  }
+
+  .help-actions {
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .help-actions .button {
+    min-height: 58px;
+    font-size: 22px;
+  }
+
+  .help-divider {
+    margin: 12px 0;
+  }
+
+  .google-button {
+    min-height: 56px;
+    gap: 9px;
+    font-size: 17px;
+  }
+
+  .google-button small {
+    font-size: 8px;
+  }
+
+  .google-g {
+    font-size: 29px;
+  }
+
+  .signup-content {
+    padding-bottom: 18px;
+  }
+
+  .native-signup-form {
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .signup-field {
+    min-height: 52px;
+    gap: 11px;
+    padding: 7px 14px;
+    border-width: 1.5px;
+  }
+
+  .signup-field > svg {
+    width: 28px;
+    height: 28px;
+    flex-basis: 28px;
+  }
+
+  .signup-field > input {
+    font-size: 16px;
+  }
+
+  .password-toggle {
+    width: 33px;
+    height: 33px;
+    flex-basis: 33px;
+  }
+
+  .signup-submit {
+    min-height: 56px;
+    font-size: 22px;
+  }
+
+  .signup-providers {
+    gap: 6px;
+    padding: 0 5px;
+  }
+
+  .provider-button {
+    min-height: 46px;
+    gap: 10px;
+    font-size: 15px;
+  }
+
+  .provider-button > svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .signup-terms {
+    margin-top: 12px;
+    font-size: 12px;
+  }
+
+  .signup-existing {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .intro-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-card {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    justify-items: start;
+    column-gap: 9px;
+    text-align: left;
+  }
+
+  .intro-card-icon {
+    grid-row: span 3;
+    margin: auto 0;
+  }
+
+  .card-illustration {
+    display: none;
+  }
+
+  .intro-card h3 {
+    font-size: 14px;
+  }
+
+  .intro-card p {
+    font-size: 12px;
+  }
+
+  .biometric-card h2 {
+    font-size: 14px;
+  }
+}

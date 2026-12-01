@@ -99,6 +99,67 @@ input {
   letter-spacing: 0;
 }
 
+.cuida-logo {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: min(100%, 340px);
+  margin: 0 auto;
+  color: var(--green-dark);
+  line-height: 1;
+  text-align: center;
+}
+
+.logo-roof {
+  width: 155px;
+  height: 45px;
+  margin-bottom: -8px;
+  overflow: visible;
+}
+
+.logo-roof path {
+  fill: none;
+  stroke: #8eaf9f;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 9px;
+}
+
+.logo-word {
+  color: #477a78;
+  font-size: clamp(42px, 7vw, 66px);
+  font-weight: 800;
+  letter-spacing: -3px;
+}
+
+.logo-word > span {
+  color: #eab75e;
+}
+
+.logo-heart {
+  line-height: 1;
+}
+
+.logo-heart-top {
+  position: absolute;
+  top: 21px;
+  color: var(--yellow);
+  font-size: 29px;
+}
+
+.logo-heart-bottom {
+  margin-top: -1px;
+  color: var(--coral);
+  font-size: 23px;
+}
+
+.logo-tagline {
+  margin-top: 4px;
+  color: var(--green-dark);
+  font-size: 14px;
+  font-weight: 600;
+}
+
 .public-header,
 .dashboard-header {
   display: flex;
@@ -249,6 +310,20 @@ input {
 @media (max-width: 420px) {
   .brand-name {
     font-size: 19px;
+  }
+
+  .logo-roof {
+    width: 125px;
+    height: 38px;
+  }
+
+  .logo-heart-top {
+    top: 18px;
+    font-size: 25px;
+  }
+
+  .logo-word {
+    font-size: 48px;
   }
 
   .brand-mark {
