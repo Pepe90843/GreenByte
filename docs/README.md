@@ -24,7 +24,7 @@ Abre `index.html` directamente en un navegador moderno o sirve la carpeta raíz 
 | `css/onboarding.css` | Estilos de información, acceso y registro |
 | `css/app.css` | Estilos de inicio e historia |
 | `js/script.js` | Interacciones sencillas del formulario y avisos de demo |
-| `img/` | Imágenes de referencia del producto |
+| `img/` | Referencias visuales, icono circular de CuidaMe y favicon del sitio |
 
 ## Diseño y accesibilidad
 

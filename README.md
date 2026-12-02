@@ -17,6 +17,8 @@ Abre `index.html` en un navegador moderno. No hay paso de compilación ni depend
 - `css/landing.css`: bienvenida.
 - `css/onboarding.css`: estilos de las pantallas de información, ayuda y registro.
 - `css/app.css`: estilos del inicio y la historia.
+- `img/logo-icono-cuidame.png`: icono circular de marca usado en las cabeceras.
+- `img/favicon-cuidame.ico`: icono del sitio en las pestañas del navegador.
 - `js/script.js`: interacciones del prototipo.
 - `docs/README.md`: guía del producto, diseño y límites de la demo.
 - `AGENTS.md`: contexto y pautas para colaborar en el repositorio.

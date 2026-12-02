@@ -83,6 +83,7 @@
 }
 
 .emergency-heading {
+  margin-bottom: 26px;
   text-align: center;
 }
 
@@ -91,7 +92,7 @@
 }
 
 .emergency-heading p:last-child {
-  margin: 0 auto 16px;
+  margin: 0 auto;
   max-width: 560px;
   color: #765950;
   font-size: 13px;
@@ -120,6 +121,7 @@
   cursor: pointer;
   font: inherit;
   text-align: center;
+  transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 
 .emergency-option svg {
@@ -144,7 +146,14 @@
 }
 
 .emergency-option:hover {
-  background: #c91e1e;
+  transform: translateY(-3px);
+  border-color: #9f1916;
+  background: #b91f1a;
+  box-shadow: 0 9px 18px #8f282866;
+}
+
+.emergency-option:active {
+  transform: translateY(-1px) scale(.99);
 }
 
 .emergency-option:focus-visible {
