@@ -18,30 +18,12 @@
 }
 
 .onboarding-header .cuida-logo {
-  width: min(100%, 350px);
+  width: min(100%, 150px);
   padding-top: 2px;
 }
 
-.onboarding-header .logo-roof {
-  width: 180px;
-  height: 52px;
-}
-
-.onboarding-header .logo-word {
-  font-size: clamp(52px, 10vw, 75px);
-}
-
-.onboarding-header .logo-heart-top {
-  top: 24px;
-  font-size: 32px;
-}
-
-.onboarding-header .logo-heart-bottom {
-  font-size: 24px;
-}
-
-.onboarding-header .logo-tagline {
-  font-size: 15px;
+.onboarding-header .official-logo {
+  width: clamp(110px, 15vw, 140px);
 }
 
 .screen-back {
@@ -725,25 +707,7 @@
   }
 
   .onboarding-header .cuida-logo {
-    width: min(100%, 300px);
-  }
-
-  .onboarding-header .logo-roof {
-    width: 145px;
-    height: 43px;
-  }
-
-  .onboarding-header .logo-word {
-    font-size: clamp(44px, 12vw, 62px);
-  }
-
-  .onboarding-header .logo-heart-top {
-    top: 20px;
-    font-size: 27px;
-  }
-
-  .onboarding-header .logo-tagline {
-    font-size: 13px;
+    width: min(100%, 150px);
   }
 
   .screen-title {

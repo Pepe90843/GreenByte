@@ -15,6 +15,10 @@
   margin: 0 auto;
 }
 
+.welcome-header .official-logo {
+  width: clamp(135px, 19vw, 180px);
+}
+
 .welcome-layout {
   display: grid;
   width: min(1180px, calc(100% - 48px));
@@ -188,17 +192,8 @@
 }
 
 .mini-logo {
-  color: var(--green);
-  font-size: 17px;
-  font-weight: 800;
-}
-
-.mini-logo span {
-  color: #e3ae57;
-}
-
-.mini-heart {
-  color: var(--coral);
+  width: 72px;
+  height: auto;
 }
 
 .preview-play {

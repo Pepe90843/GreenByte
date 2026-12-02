@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3e7777">
+  <meta name="description" content="Pantalla de inicio de muestra de CuidaMe.">
+  <title>Inicio — CuidaMe</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="home-preview">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="dashboard-header">
+    <a class="site-brand" href="../index.html" aria-label="CuidaMe, volver a la bienvenida">
+      <img class="site-brand-icon" src="../img/logo-icono-cuidame.png" alt="">
+      <span class="site-brand-name">Cuida<span>Me</span></span>
+    </a>
+  </header>
+
+  <main id="contenido" class="dashboard-main">
+    <section class="dashboard-welcome" aria-labelledby="welcome-title">
+      <div>
+        <h1 id="welcome-title">¡Bienvenido/a a CuidaMe!</h1>
+        <p>Estamos aquí para ti. ¡Empecemos!</p>
+      </div>
+      <span class="dashboard-sun" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="home-shortcuts" aria-label="Recursos de apoyo">
+      <article class="home-shortcut">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 48 48 28v20L7 58Zm0 0V39l41-20v9M14 44v7m9-12v7m9-12v7m9-12v7M47 19l10-5v31l-9 4" /><path d="M7 58h43" /></svg>
+        <h2>Rampas y accesos</h2>
+      </article>
+      <article class="home-shortcut">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 25h38l9 10 5 2v13H5Z" /><path d="M9 25v-9h29l8 9M6 34h47M15 16v9m12-9v9m12-9v9" /><circle cx="18" cy="50" r="6" /><circle cx="46" cy="50" r="6" /></svg>
+        <h2>Transporte adaptado</h2>
+      </article>
+      <article class="home-shortcut">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 54c2-13 9-21 20-26 8-4 14-9 18-18M8 54h48M26 54c1-8 5-15 13-21" /><circle cx="46" cy="10" r="5" /><path d="M15 27c0-5 4-9 9-9s9 4 9 9m-9-9v-6m-15 8-4-4m28 4 4-4" /></svg>
+        <h2>Espacios abiertos</h2>
+      </article>
+      <article class="home-shortcut">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="19" r="11" /><path d="M12 56v-5a20 20 0 0 1 40 0v5Zm20-26v17m-7-8h14" /><path d="M23 17h18" /></svg>
+        <h2>Asistencia 24/7</h2>
+      </article>
+    </section>
+
+    <section class="emergency-panel" aria-labelledby="emergency-title">
+      <div class="emergency-heading">
+        <p class="eyebrow">Ayuda urgente</p>
+        <h2 id="emergency-title">Llamadas de emergencia</h2>
+        <p>El 112 es para emergencias reales. El contacto familiar no está configurado en esta muestra.</p>
+      </div>
+      <div class="emergency-actions">
+        <button class="emergency-option" type="button" data-demo-message="El SOS familiar no está configurado en este prototipo.">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="14" r="8" /><path d="M9 41v-5a15 15 0 0 1 30 0v5Zm15-12v12m-5-6h10" /><circle cx="7" cy="25" r="4" /><circle cx="41" cy="25" r="4" /><path d="M1 41v-3a6 6 0 0 1 10-4m36 7v-3a6 6 0 0 0-10-4" /></svg>
+          <strong>SOS familiar</strong>
+          <small>Contactos familiares no configurados</small>
+        </button>
+        <a class="emergency-option" href="tel:112">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5 7 9c-2 2 0 10 8 19s17 14 19 12l5-5-10-9-5 4c-3-1-7-5-8-8l4-5Z" /><path d="M27 8c0-4 3-7 7-7s7 3 7 7c0 5-7 9-7 9s-7-4-7-9Z" /></svg>
+          <strong>112 · Urgencias</strong>
+          <small>Llamar directamente a emergencias</small>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <a class="is-current" href="#contenido" aria-current="page">
+      <span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z" /></svg></span>
+      <small>Inicio</small>
+    </a>
+    <button type="button" data-demo-message="Mi Historia aún no está disponible en este prototipo.">
+      <span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a2 2 0 0 1 2 2v16l-8-4-8 4V5a2 2 0 0 1 2-2Z" /><path d="M9 8h6m-6 4h6" /></svg></span>
+      <small>Mi Historia</small>
+    </button>
+    <button type="button" data-demo-message="Cuidados aún no está disponible en este prototipo.">
+      <span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z" /></svg></span>
+      <small>Cuidados</small>
+    </button>
+    <button type="button" data-demo-message="El perfil aún no está disponible en este prototipo.">
+      <span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="5" r="2" /><path d="m8 8 4 2 2 4h5l2 3h-8l-2-4-4 5m1-8-3 5H3" /><circle cx="7" cy="18" r="3" /><circle cx="18" cy="18" r="2" /></svg></span>
+      <small>Perfil</small>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../js/script.js" defer></script>
+</body>
+</html>

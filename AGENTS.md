@@ -24,6 +24,8 @@ Este repositorio contiene CuidaMe, un prototipo web de apoyo cotidiano para pers
 - `docs/README.md`: documentación funcional y validación manual.
 - No hay framework ni paso de compilación. Se puede abrir `index.html` en un navegador moderno.
 - Mantén la implementación adecuada para un estudiante de 2.º de DAW: utiliza HTML, CSS y JavaScript claros, funciones pequeñas y eventos DOM sencillos. Evita frameworks, patrones avanzados y dependencias que no sean necesarias.
+- Añade comentarios cuando expliquen lógica compleja o contexto que ayude a entender el código; evita comentar lo que ya resulta obvio.
+- Separa el código en archivos por responsabilidad cuando hacerlo aporte claridad o facilite el mantenimiento. Evita concentrar funcionalidades distintas en un único archivo, pero no dividas código relacionado si la separación no aporta un beneficio real.
 
 ## Cambios y validación
 

@@ -12,9 +12,11 @@ Abre `index.html` en un navegador moderno. No hay paso de compilación ni depend
 - `html/mas-informacion.html`: información sobre CuidaMe.
 - `html/ayuda.html`: acceso de muestra y entrada al registro.
 - `html/registro.html`: formulario de registro de muestra (no crea cuentas).
+- `html/inicio.html`: pantalla de inicio de muestra hasta las llamadas de emergencia.
 - `css/style.css`: colores, tipografía, botones y estilos comunes.
 - `css/landing.css`: bienvenida.
 - `css/onboarding.css`: estilos de las pantallas de información, ayuda y registro.
+- `css/app.css`: estilos del inicio y la historia.
 - `js/script.js`: interacciones del prototipo.
 - `docs/README.md`: guía del producto, diseño y límites de la demo.
 - `AGENTS.md`: contexto y pautas para colaborar en el repositorio.
