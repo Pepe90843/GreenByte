@@ -17,13 +17,10 @@
   padding: 0 24px;
 }
 
-.onboarding-header .cuida-logo {
-  width: min(100%, 150px);
-  padding-top: 2px;
-}
-
-.onboarding-header .official-logo {
-  width: clamp(110px, 15vw, 140px);
+.onboarding-header .site-brand-icon {
+  width: 56px;
+  height: 56px;
+  flex-basis: 56px;
 }
 
 .screen-back {
@@ -706,8 +703,14 @@
     padding-left: 14px;
   }
 
-  .onboarding-header .cuida-logo {
-    width: min(100%, 150px);
+  .onboarding-header .site-brand {
+    margin-left: 52px;
+  }
+
+  .onboarding-header .site-brand-icon {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
   }
 
   .screen-title {

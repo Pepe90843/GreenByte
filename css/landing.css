@@ -8,15 +8,13 @@
 }
 
 .welcome-header {
-  padding-top: 12px;
+  padding: 12px 20px 0;
 }
 
-.welcome-header .cuida-logo {
-  margin: 0 auto;
-}
-
-.welcome-header .official-logo {
-  width: clamp(135px, 19vw, 180px);
+.welcome-header .site-brand-icon {
+  width: 68px;
+  height: 68px;
+  flex-basis: 68px;
 }
 
 .welcome-layout {
